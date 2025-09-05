@@ -1,0 +1,15 @@
+spring:
+  data:
+    redis:
+      host: localhost
+      port: 6379
+  security:
+    user:
+      name: admin
+      password: admin123
+
+ratelimit:
+  limit: 100
+  window-seconds: 60
+server:
+  port: 8080
